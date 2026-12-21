@@ -1,0 +1,3 @@
+5e4b50e484940c478a4cd523d71917b789a6be2a49cccba1cc7b8ed1108b7c7c  Zaton-Last-Shift-10min.exe
+e91cfb75b60e6e5c18fc785c58d06ebd8dbe87c3ad41fcc5ef91041e1b46a978  Otliv-Low-Tide-1h.exe
+08f5f2453b2d9a1013137bca92c4a4a005dea5076705d777b2362e2a48501f7f  Zaton-Last-Ferry-24h.exe
