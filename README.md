@@ -9,6 +9,10 @@
 | 1 час / 1 h | Отлив / Low Tide | **[↓ EXE · 138 MB](https://github.com/Cryptopiy/GPT-6.3-ASTRA-1MIN-10MIN-24H-METRO/releases/download/v1.0/Otliv-Low-Tide-1h.exe)** | [Godot ↗](02-1h-Persistent/) |
 | 24 часа / 24 h | Затон. Последний рейс / Zaton: Last Ferry | **[↓ EXE · 558 MB](https://github.com/Cryptopiy/GPT-6.3-ASTRA-1MIN-10MIN-24H-METRO/releases/download/v1.0/Zaton-Last-Ferry-24h.exe)** | [Godot ↗](03-24h-Persistent/) |
 
+| 10 мин / 10 min | 1 час / 1 h | 24 часа / 24 h |
+|:---:|:---:|:---:|
+| [![Последняя смена / Last Shift](01-10min-Persistent/preview.jpg)](01-10min-Persistent/) | [![Отлив / Low Tide](02-1h-Persistent/preview.png)](02-1h-Persistent/) | [![Последний рейс / Last Ferry](03-24h-Persistent/preview.png)](03-24h-Persistent/) |
+
 ## Как запустить игру
 
 1. Выбери игру в таблице и нажми **↓ EXE**. Для игры достаточно одного файла. Скачивать весь репозиторий и устанавливать Godot не нужно.
