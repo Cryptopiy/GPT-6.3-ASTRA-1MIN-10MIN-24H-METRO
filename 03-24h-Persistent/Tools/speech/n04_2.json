@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "version": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+  "name": "n04_2",
+  "index": 2,
+  "script": [
+    "«Затон», ответьте! Заберём вас у старого моста. Дайте красный! Выход обесточен. Пройдите в щитовую через санитарный вагон. Мы у пролёта. Видишь дым? Пройдёшь дворами к воде. Беги к ракетнице, вспышка их отпугнёт! Вижу огонь, «Затон»! Иду за тобой. Пап! Давай руку... Успели.",
+    "«Затон», ответьте! Заберём вас у старого моста. Дайте красный! Выход обесточен! Пройдите в щитовую через санитарный вагон. Мы у пролёта. Видишь дым? Пройдёшь дворами к воде. Беги к ракетнице! Вспышка их отпугнёт. Вижу огонь, «Затон»! Иду за тобой. Пап... Давай руку. Успели!",
+    "«Затон», ответьте! Заберём вас у старого моста. Дайте красный!  Выход обесточен. Пройдите в щитовую через санитарный вагон.  Мы у пролёта. Видишь дым? Пройдёшь дворами к воде.  Беги к ракетнице! Вспышка их отпугнёт!  Вижу огонь, «Затон»! Иду за тобой.  Пап, Давай руку.  Успели…"
+  ],
+  "instruct": [
+    "A Russian actress, feminine warm low register. Adult woman aged twenty-five, speaking fluent native Russian with an unmarked Moscow accent. Natural dynamic, fast urgent dialogue with a faint shortness of breath. She is barely holding back tears and is scared to lose her father. Pace varies. She calls out to him and speaks with real feeling. In the end, a very quiet tender sigh of relief.",
+    "Russian language. An assertive young adult female, a ferry worker. Standard Russian, full, clear mid pitch voice with a slight rasp. An intense urgent personal call, conversational, nervous, emphatic and natural, like a line in a Russian film. Medium-fast pace, slightly out of breath. Drop to a warm tone at the end.",
+    "成年女性，二十六岁，用地道的标准俄罗斯口音说俄语。真人演员，自然真实的声音，年轻温柔的中低音女声，一丝沙哑，感情充沛，像是电影中的对话。紧张焦急，语速有变化，有着急的呼吸感，最后轻柔温暖地松了一口气。"
+  ],
+  "seed": 1211989,
+  "rate": 24000,
+  "seconds": 27.6,
+  "temperature": 0.824
+}

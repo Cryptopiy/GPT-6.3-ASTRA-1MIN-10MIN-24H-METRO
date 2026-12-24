@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "version": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+  "name": "n03",
+  "index": 0,
+  "script": "Зато́н, ответьте! Заберём вас у старого моста́. Дайте красный.   Выход обесточен. Пройдите в щитовую через санитарный вагон.   Мы у пролёта. Видишь дым? Пройдёшь дворами к воде.   Беги к ракетнице! Вспышка их отпугнёт!   Вижу огонь, Зато́н! Иду за тобой.   Пап... Давай руку.   Успели.",
+  "instruct": "A woman speaking in native standard Russian. Natural intimate cinematic voice, 25 years old, mid register, light breath, genuine concern and quiet intensity. She stresses important words, sounds human, in a real conversation. At the end she is tender and relieved.",
+  "seed": 18111,
+  "rate": 24000,
+  "seconds": 26.0,
+  "temperature": 0.86
+}
