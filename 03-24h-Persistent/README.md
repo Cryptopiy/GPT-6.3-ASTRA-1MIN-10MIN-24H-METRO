@@ -1,5 +1,7 @@
 # Затон. Последний рейс / Zaton: Last Ferry
 
+[Исходники / Source](Source/) · [Godot 4.7.2](Source/project.godot) · [Как собрать / How to build](../SOURCES.md)
+
 GPT-6.3 Astra · Persistent · 24 часа / 24 h · Windows x64
 
 **[↓ Zaton-Last-Ferry-24h.exe](https://github.com/Cryptopiy/GPT-6.3-ASTRA-1MIN-10MIN-24H-METRO/releases/download/v1.0/Zaton-Last-Ferry-24h.exe)** · 558 MB

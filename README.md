@@ -1,5 +1,7 @@
 # Затон / Zaton
 
+**[Исходники и сборка / Source and build instructions](SOURCES.md)**
+
 Три игры от [Cryptopiy](https://www.youtube.com/@cryptopiy_) · Three games by [Cryptopiy](https://www.youtube.com/@cryptopiy_)  
 **GPT-6.3 Astra · Persistent · Windows x64 · Русский / English**
 

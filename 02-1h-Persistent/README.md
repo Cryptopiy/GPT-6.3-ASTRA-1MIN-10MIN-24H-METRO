@@ -1,5 +1,7 @@
 # Отлив / Low Tide
 
+[Исходники / Source](Source/) · [Godot 4.7.2](Source/project.godot) · [Как собрать / How to build](../SOURCES.md)
+
 GPT-6.3 Astra · Persistent · 1 час / 1 h · Windows x64
 
 **[↓ Otliv-Low-Tide-1h.exe](https://github.com/Cryptopiy/GPT-6.3-ASTRA-1MIN-10MIN-24H-METRO/releases/download/v1.0/Otliv-Low-Tide-1h.exe)** · 138 MB
