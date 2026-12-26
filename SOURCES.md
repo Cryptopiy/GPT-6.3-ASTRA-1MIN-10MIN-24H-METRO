@@ -1,5 +1,7 @@
 # Исходники игр / Game sources
 
+[English build instructions](README.en.md#source-and-builds) · [Low Tide voice script](02-1h-Persistent/Tools/voice.en.json) · [Last Ferry source glossary and voice scripts](03-24h-Persistent/Tools/ENGLISH.md)
+
 Чтобы поиграть, выберите [готовую игру](README.md) в таблице. Для редактирования скачайте **Code → Download ZIP** с ветки **main** и распакуйте в короткий путь. Например, в `C:\Games\Dev`. Сохраните структуру каталогов.
 
 To play, use the [game downloads](README.md). To edit the games, choose **Code → Download ZIP** on **main** and extract to a short path such as `C:\Games\Dev`. Keep the folder structure intact.

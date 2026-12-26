@@ -1,0 +1,34 @@
+{
+  "first": {
+    "voice": "Pavel",
+    "script": "Beacon Seven, this is the boat. We’ve got one trip left before high tide. The switchboard is in the workshop past the train. Turn the power on."
+  },
+  "diary": {
+    "voice": "Irina",
+    "script": "04:17. Train 713 is hanging over the river. I shut down the beacon. The resonators follow the hum."
+  },
+  "power": {
+    "voice": "Irina",
+    "script": "Attention. Power restored. Unlocking the floodgate."
+  },
+  "after": {
+    "voice": "Pavel",
+    "script": "You sure made a racket. Into the yard, quick! Follow the yellow pipe to the water."
+  },
+  "pier": {
+    "voice": "Pavel",
+    "script": "I’m at the bridge. Sound the horn on the pier."
+  },
+  "end": {
+    "voice": "Pavel",
+    "script": "I see the light, Seven. I’m coming for you. Hold on."
+  },
+  "dive": {
+    "voice": "Pavel",
+    "script": "They’re below you! Keep moving!"
+  },
+  "echo": {
+    "voice": "Irina",
+    "script": "The last train is leaving from track one. Stand clear. The doors are closing."
+  }
+}

@@ -1,5 +1,7 @@
 # Затон / Zaton
 
+**[English downloads and walkthroughs](README.en.md)** · [Translations of signs and documents](03-24h-Persistent/FIELD-GUIDE.en.md) · [Voice scripts and source notes](03-24h-Persistent/Tools/ENGLISH.md)
+
 **[Исходники и сборка / Source and build instructions](SOURCES.md)**
 
 Три игры от [Cryptopiy](https://www.youtube.com/@cryptopiy_) · Three games by [Cryptopiy](https://www.youtube.com/@cryptopiy_)  

@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "version": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+  "name": "n03",
+  "index": 0,
+  "script": "Zaton, come in! We’ll pick you up at the old bridge. Fire a red flare.   The exit has no power. Go through the medical carriage to the power room.   We’re by the bridge. See the smoke? Cut through the yards to reach the water.   Run to the flare launcher! The flash will scare them off!   I see the flare, Zaton! I’m coming for you.   Dad... Give me your hand.   We made it.",
+  "instruct": "A woman speaking in native standard Russian. Natural intimate cinematic voice, 25 years old, mid register, light breath, genuine concern and quiet intensity. She stresses important words, sounds human, in a real conversation. At the end she is tender and relieved.",
+  "seed": 18111,
+  "rate": 24000,
+  "seconds": 26.0,
+  "temperature": 0.86
+}

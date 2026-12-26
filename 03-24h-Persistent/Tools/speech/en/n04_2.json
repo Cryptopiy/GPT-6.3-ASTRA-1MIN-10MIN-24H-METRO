@@ -1,0 +1,20 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "version": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+  "name": "n04_2",
+  "index": 2,
+  "script": [
+    "Zaton, come in! We’ll pick you up at the old bridge. Fire a red flare! The exit has no power. Go through the medical carriage to the power room. We’re by the bridge. See the smoke? Cut through the yards to reach the water. Run to the flare launcher, the flash will scare them off! I see the flare, Zaton! I’m coming for you. Dad! Give me your hand... We made it.",
+    "Zaton, come in! We’ll pick you up at the old bridge. Fire a red flare! The exit has no power! Go through the medical carriage to the power room. We’re by the bridge. See the smoke? Cut through the yards to reach the water. Run to the flare launcher! The flash will scare them off. I see the flare, Zaton! I’m coming for you. Dad... Give me your hand. We made it!",
+    "Zaton, come in! We’ll pick you up at the old bridge. Fire a red flare!  The exit has no power. Go through the medical carriage to the power room.  We’re by the bridge. See the smoke? Cut through the yards to reach the water.  Run to the flare launcher! The flash will scare them off!  I see the flare, Zaton! I’m coming for you.  Dad, give me your hand.  We made it…"
+  ],
+  "instruct": [
+    "A Russian actress, feminine warm low register. Adult woman aged twenty-five, speaking fluent native Russian with an unmarked Moscow accent. Natural dynamic, fast urgent dialogue with a faint shortness of breath. She is barely holding back tears and is scared to lose her father. Pace varies. She calls out to him and speaks with real feeling. In the end, a very quiet tender sigh of relief.",
+    "Russian language. An assertive young adult female, a ferry worker. Standard Russian, full, clear mid pitch voice with a slight rasp. An intense urgent personal call, conversational, nervous, emphatic and natural, like a line in a Russian film. Medium-fast pace, slightly out of breath. Drop to a warm tone at the end.",
+    "A 26-year-old woman speaking Russian with a native standard Russian accent. Natural, lifelike acting. A young, gentle, medium-low voice with a slight rasp, full of emotion like dialogue in a film. Tense and anxious, with changes in pace and slightly hurried breathing. End with a soft, warm sigh of relief."
+  ],
+  "seed": 1211989,
+  "rate": 24000,
+  "seconds": 27.6,
+  "temperature": 0.824
+}

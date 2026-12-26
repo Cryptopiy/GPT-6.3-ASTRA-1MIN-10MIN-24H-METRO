@@ -1,5 +1,7 @@
 # Затон. Последний рейс / Zaton: Last Ferry
 
+[English downloads](../README.en.md) · [Last Ferry guide](../README.en.md#zaton-last-ferry) · [Signs, maps and letters](FIELD-GUIDE.en.md) · [English source notes](Tools/ENGLISH.md)
+
 [Исходники / Source](Source/) · [Godot 4.7.2](Source/project.godot) · [Как собрать / How to build](../SOURCES.md)
 
 GPT-6.3 Astra · Persistent · 24 часа / 24 h · Windows x64

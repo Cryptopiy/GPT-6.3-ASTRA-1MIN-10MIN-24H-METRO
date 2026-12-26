@@ -1,0 +1,26 @@
+{
+  "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+  "version": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+  "name": "n05_4",
+  "index": 4,
+  "script": [
+    "Dad… Give me your hand. We made it…",
+    "I see the flare, Zaton! I’m coming for you. Dad… Give me your hand. We made it!",
+    "Dad... Give me your hand! We made it.",
+    "Dad! Give me your hand. We made it...",
+    "Dad, give me your hand... We made it!",
+    "Dad… Give me your hand. We made it."
+  ],
+  "instruct": [
+    "A young woman of 26 speaking natural, unaccented Russian. Warm, resonant, slightly husky voice in a medium-low register. She speaks quickly and clearly, slightly out of breath. She is worried about her father and trying to hide it. End with tenderness and relief.",
+    "A young woman of 26 speaking natural, unaccented Russian. Warm, resonant, slightly husky voice in a medium-low register. She speaks quickly and clearly, slightly out of breath. She is worried about her father and trying to hide it. End with tenderness and relief.",
+    "A young woman of 26 speaking natural, unaccented Russian. Warm, resonant, slightly husky voice in a medium-low register. She speaks quickly and clearly, slightly out of breath. She is worried about her father and trying to hide it. End with tenderness and relief. Her voice softens. Deliver the last line with a smile, almost in a whisper.",
+    "A 26-year-old woman speaking Russian, tender and excited. Slightly above middle pitch, natural inflection. She calls her father and reaches out her hand. She says the last word on a relieved exhale, smiling, almost whispering.",
+    "Russian language. An adult woman, 26, with a warm clear medium-pitch Russian voice. She calls her father, then exhales with deep relief, almost whispering the last word as a tender statement, a tearful smile.",
+    "Adult woman speaking native Russian. A light airy raw emotional tone. A happy reunion, soft relieved exhale at the end, natural and slow."
+  ],
+  "seed": 73512,
+  "rate": 24000,
+  "seconds": 5.36,
+  "temperature": 0.869
+}

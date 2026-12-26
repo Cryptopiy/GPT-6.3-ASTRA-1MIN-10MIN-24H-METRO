@@ -11,7 +11,7 @@ func _initialize():
 	if not target:
 		quit(1)
 		return
-	target.store_line("ЗАТОН · Последний рейс")
+	target.store_line("ЗАТОН · Последний рейс / Zaton · Last Ferry")
 	target.store_line("Godot Engine "+str(Engine.get_version_info().string))
 	target.store_line("https://godotengine.org/license/\n")
 	target.store_line(Engine.get_license_text())

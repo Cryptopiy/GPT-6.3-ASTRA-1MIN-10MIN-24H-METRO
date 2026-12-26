@@ -24,48 +24,18 @@ def disk(path):
 
 
 def controls():
-    text = (BASE / "README.md").read_text("utf-8").split("## Материалы проекта")[0]
-    intro, keys = text.split("## Управление")
-    body = [
-        "ЗАТОН · ПОСЛЕДНИЙ РЕЙС",
-        "",
-        "Распакуйте всю папку и запустите Zaton.exe двойным щелчком.",
-        "Оставьте Zaton.pck рядом с Zaton.exe. Дождитесь заполнения шкалы.",
-        "Для игры нужна 64-разрядная Windows и видеокарта с поддержкой Vulkan.",
-        "",
-        intro.split("\n\n")[-2].strip(),
-        "",
-        "УПРАВЛЕНИЕ",
-    ]
-    for line in keys.splitlines():
-        if line.startswith("|"):
-            key, label = (piece.strip() for piece in line.strip("|").split("|"))
-            if key not in ("---", "Клавиши"):
-                body.append(f"{key:50}{label}")
-        elif line.startswith("## "):
-            body.append(line[3:].upper())
-        else:
-            body.append(line.replace("`",""))
-    body.extend([
-        "Сохраняются настройки. При перезапуске уровень начинается заново.",
-        "Полноэкранный режим переключается по F11 или Alt + Enter.",
-        "",
-        "Движок Godot. Список компонентов и уведомления в Godot-LICENSE.txt.",
-        "Голос Нади синтезирован для этой игры в Qwen3-TTS VoiceDesign.",
-        "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
-        "",
-    ])
-    result = "\r\n".join(body)
-    if "последний смотритель" not in result or "F3" not in result or "Build/" in result:
+    # The split EXE/PCK archive needs different instructions from the single-file release.
+    text = Path(__file__).with_name("README.portable.txt").read_text("utf-8")
+    if not all(token in text for token in ("РУССКИЙ", "ENGLISH", "Zaton.exe", "Zaton.pck", "F3")):
         raise ValueError("Check the portable instructions")
-    return result.encode("utf-8-sig")
+    return text.replace("\n", "\r\n").encode("utf-8-sig")
 
 
 def make(tag, verify, extract):
     version = re.search(r'config/version="([0-9.]+)"', (BASE / "Source/project.godot").read_text("utf-8"))[1]
     archive = BASE / f"Zaton-{version}-Windows-x64.zip"
     qa = BASE / "QA" / tag
-    qa.mkdir(exist_ok=True)
+    qa.mkdir(parents=True, exist_ok=True)
     data = controls()
     if not verify:
         with zipfile.ZipFile(archive, "x", zipfile.ZIP_DEFLATED, compresslevel=3) as z:

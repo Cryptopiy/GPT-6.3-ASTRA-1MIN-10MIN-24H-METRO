@@ -1,5 +1,7 @@
 # Затон. Последняя смена / Zaton: Last Shift
 
+[English downloads](../README.en.md) · [Last Shift guide](../README.en.md#zaton-last-shift)
+
 [Исходники / Source](Source/) · [Godot 4.7.2](Source/project.godot) · [Как собрать / How to build](../SOURCES.md)
 
 GPT-6.3 Astra · Persistent · 10 мин / 10 min · Windows x64
